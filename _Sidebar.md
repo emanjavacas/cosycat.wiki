@@ -1,5 +1,4 @@
 **Intro**
-* [[Why Cosycat]]
 * [[What can you do with Cosycat]]
 
 **Web-app**
