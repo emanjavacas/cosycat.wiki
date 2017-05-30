@@ -6,13 +6,9 @@ Cosycat is designed for easy use by students and researchers of various abilitie
 
 Queries are the system Cosycat uses to retrieve specified information from the files of the corpus. Cosycat queries use a standardised regex query system which defines the form and item to be retrieved in general terms and allows specification through the use of a variety of wild cards.
 
-By entering a regex expression specifying a particular set of results, users can retrieve hits relevant to their investigation. These expressions can be specific, querying individual sentences or words, or more general, querying for a range of words, orthographical possibilities or structures using wildcards. Examples of queries used in MBG's research below along with descriptions of the intended target.
-
- * *(Insert example queries here)
+By entering a regex expression specifying a particular set of results, users can retrieve hits relevant to their investigation. These expressions can be specific, querying individual sentences or words, or more general, querying for a range of words, orthographical possibilities or structures using wildcards.
  
-The regex expressions can recognise any string of words and symbols (provided those symbols that are wildcards are 'escaped' first) and allows for underspecified items and alternatives. The more specific the query entered is, the less 'noise' will be retrieved in the results; the more general, the wider the scope will be, the query retrieving a wider range of possible results. Below find a list of useful, often used regex expressions.
-
- * *(Insert regex key here)
+The regex expressions can recognise any string of words and symbols (provided those symbols that are wildcards are 'escaped' first) and allows for underspecified items and alternatives. The more specific the query entered is, the less 'noise' will be retrieved in the results; the more general, the wider the scope will be, the query retrieving a wider range of possible results.
  
 Queries are entered in the search box of the query pane.
 
@@ -60,7 +56,6 @@ Multiple sort criteria can be applied to the same query through the use of the *
   * **author**
   * **translation**
   * **PTC**
-  * *ADD FILTER DESCRIPTIONS*
 Can be undone with the associated eraser button.
 
 4. **Hide Hits:** Allows the user to select which hits should be hidden in the query pane results with the options of:
@@ -68,7 +63,6 @@ Can be undone with the associated eraser button.
   * **Kept**
   * **Discarded**
   * **Unseen**
-  * *(Add option descriptions)
 
 5. **Prop:** (Add description text)
 
