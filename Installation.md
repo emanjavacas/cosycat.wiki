@@ -35,7 +35,7 @@ Before you can run the app executable you need to make sure the following extern
 In order to run Cosycat you need to point it to the corpora you want to make available
 and to the the database connection (in case you are running MongoDB on a non-default port).
 Additionally, there are other optional variables that can be set or customize.
-All configuration should go into a file in [edn format](https://en.wikipedia.org/wiki/Extensible_Data_Notation)
+All configuration should go into a config.edn file in [edn format](https://en.wikipedia.org/wiki/Extensible_Data_Notation)
 such as the following
 (documentation for each variable is shown in place as comments).
 
