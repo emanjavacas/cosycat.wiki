@@ -44,7 +44,7 @@ such as the following
  :avatar-path "img/avatars/"                        ;where to store generated avatars
  :tagset-paths ["/dir/with/tagsets" "another/path"] ;paths with tagset json files
  :database-url "mongodb://127.0.0.1:27017/cosycat"  ;mongodb URL (do not change unless you run mongod on a different port)
- :pass "pass"                                       ;admin password
+ :admin "Luke"                                      ;user name of the admin
  :port 3000                                         ;port to serve the website on
  :session-expires 900                               ;in minutes
  :corpora [... see below ...]}
